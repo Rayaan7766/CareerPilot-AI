@@ -1,0 +1,14 @@
+backend/.venv
+backend/__pycache__
+backend/.pytest_cache
+backend/.mypy_cache
+backend/.ruff_cache
+backend/.env
+backend/htmlcov
+frontend/node_modules
+frontend/dist
+.git
+**/.env
+!**/.env.example
+*.md
+.github

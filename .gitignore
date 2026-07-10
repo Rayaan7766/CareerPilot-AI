@@ -1,0 +1,41 @@
+# --- Environment / secrets ---
+.env
+.env.*
+!.env.example
+!*/.env.example
+
+# --- Python (backend) ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+backend/.python-version
+
+# --- Node (frontend) ---
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+
+# --- IDEs ---
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.iml
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+npm-debug.log*
+
+# --- Alembic (keep the migration scripts, ignore nothing extra here —
+# listed for visibility: versions/ IS committed, unlike most of the above)

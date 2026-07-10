@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+/* Tailwind v4 is class-based-dark-mode-agnostic by default (it follows
+   prefers-color-scheme unless told otherwise). This opts back into the
+   `.dark` class strategy so a user preference (persisted in memory / a
+   future backend setting) can override the OS preference. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Design tokens — "flight deck" direction: instrument-panel precision for a
+ * career in motion. Deep navy surfaces, an amber "signal" accent standing in
+ * for runway/instrument lighting, and a teal data accent for progress and
+ * positive metrics. Raw values live here, keyed by theme; the @theme block
+ * below maps them into Tailwind utilities (bg-primary, text-foreground, ...).
+ */
+:root {
+  --background: #f6f7f9;
+  --foreground: #10151f;
+  --card: #ffffff;
+  --card-foreground: #10151f;
+  --popover: #ffffff;
+  --popover-foreground: #10151f;
+  --primary: #d98f1f;
+  --primary-foreground: #1a1204;
+  --secondary: #eef0f4;
+  --secondary-foreground: #10151f;
+  --muted: #eef0f4;
+  --muted-foreground: #5b6472;
+  --accent: #eef0f4;
+  --accent-foreground: #10151f;
+  --destructive: #d33b31;
+  --destructive-foreground: #ffffff;
+  --border: #e2e5ea;
+  --input: #e2e5ea;
+  --ring: #d98f1f;
+  --chart-1: #0f9488;
+  --chart-2: #d98f1f;
+  --chart-3: #6d5bd0;
+  --chart-4: #d65c82;
+  --chart-5: #5b6e8c;
+  --radius: 0.625rem;
+}
+
+.dark {
+  --background: #0b1220;
+  --foreground: #e9ecf2;
+  --card: #111a2c;
+  --card-foreground: #e9ecf2;
+  --popover: #111a2c;
+  --popover-foreground: #e9ecf2;
+  --primary: #f2a93b;
+  --primary-foreground: #0b1220;
+  --secondary: #17223a;
+  --secondary-foreground: #c7ced8;
+  --muted: #131c2e;
+  --muted-foreground: #8c96a8;
+  --accent: #17223a;
+  --accent-foreground: #e9ecf2;
+  --destructive: #e5484d;
+  --destructive-foreground: #ffffff;
+  --border: #223049;
+  --input: #223049;
+  --ring: #f2a93b;
+  --chart-1: #2dd4bf;
+  --chart-2: #f2a93b;
+  --chart-3: #8b7cf6;
+  --chart-4: #f2789a;
+  --chart-5: #7c93b0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display;
+  }
+  code,
+  kbd,
+  pre {
+    @apply font-mono;
+  }
+}
