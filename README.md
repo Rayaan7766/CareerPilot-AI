@@ -16,7 +16,8 @@ interview/company prep — built as a full-stack, production-shaped SaaS referen
 | Testing    | Pytest, Vitest, React Testing Library, Playwright (from Milestone 4)      |
 
 See [`docs/architecture.md`](docs/architecture.md) *(added starting Milestone 3, once
-there's an architecture worth diagramming)* for the RAG pipeline and system design.
+there's an architecture worth diagramming)* for the RAG pipeline and system design, and
+[`docs/milestones/`](docs/milestones/) for a per-milestone build log.
 
 ## Quickstart
 
