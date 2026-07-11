@@ -12,4 +12,5 @@ htmlcov
 .git
 .gitignore
 *.md
+!README.md
 tests/
